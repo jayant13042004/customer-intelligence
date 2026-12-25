@@ -1,0 +1,7 @@
+risk_group,charge_band,customers,average_churn_probability,monthly_charges_total
+Low,At or above median,314,0.10974096,29190.85
+Low,Below median,558,0.08049616,21065.0
+Medium,At or above median,214,0.45242944,19171.65
+Medium,Below median,133,0.43467072,5800.25
+High,At or above median,152,0.7492197,13067.1
+High,Below median,38,0.7279841,2006.35

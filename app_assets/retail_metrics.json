@@ -1,0 +1,28 @@
+{
+  "source": "UCI Online Retail",
+  "seed": 42,
+  "cleaning": {
+    "input_rows": 541909,
+    "kept_rows": 397884,
+    "removed_rows": 144025,
+    "rule": "Known customer, valid date/invoice, positive quantity and price; cancel invoices excluded"
+  },
+  "customers": 4338,
+  "reference_date": "2011-12-10 00:00:00",
+  "features": [
+    "recency",
+    "frequency",
+    "monetary"
+  ],
+  "outlier_rule": "cap each RFM feature at the 99th percentile, then log1p and standard scale",
+  "silhouette_by_k": {
+    "2": 0.4353879392073324,
+    "3": 0.33484867397842366,
+    "4": 0.33402252676887756,
+    "5": 0.3165306466564427,
+    "6": 0.3119080112226573
+  },
+  "selected_k": 2,
+  "cluster_stability_ari": 0.999075596748033,
+  "selection_rule": "highest sampled silhouette among k=2..6; review profiles for interpretability"
+}

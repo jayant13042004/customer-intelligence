@@ -1,0 +1,3 @@
+segment_id,customers,median_recency,median_frequency,median_monetary,profile_label,display_name
+0,2655,97.0,1.0,361.62,Longer since last purchase,Segment 0: Longer since last purchase
+1,1683,17.0,6.0,2053.02,Frequent high spend,Segment 1: Frequent high spend
