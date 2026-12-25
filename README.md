@@ -11,6 +11,8 @@ A reproducible data science portfolio project with two independent case studies.
 
 [Rebuild journal](PROGRESS.md) · [Modeling decisions](DECISIONS.md) · [Interview walkthrough](INTERVIEW.md) · [Scoring example](app_assets/sample_churn_input.csv)
 
+**Repository** [jayant13042004/customer-intelligence](https://github.com/jayant13042004/customer-intelligence). The Streamlit Community Cloud deployment is pending.
+
 ## Why these modules stay separate
 
 ```mermaid
@@ -93,7 +95,7 @@ These groups are useful descriptions of this store's historical behavior; the si
 
 The app has overview, churn evaluation, churn scoring, RFM segments, retention opportunities, and limitations pages. The churn evaluation includes held-out ROC and precision–recall curves. The retention page groups fictional telco customers by predicted risk and monthly-charge band using a development-set cutoff. It is a descriptive outreach view, not a campaign ROI estimate. Training does not run in the UI. Uploaded scoring files stay in the current session; the app does not persist them.
 
-For [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud), publish this repository to GitHub, confirm `app_assets/` is included, and select `streamlit_app.py` as the entrypoint. `requirements.txt` supplies the dependencies. No database, paid API, or secret is needed. Select Python 3.12 under Advanced settings. Verify the six pages and run the sample explanation before sharing the URL. Community Cloud resource limits can change; keeping raw data and training outside the app reduces its footprint.
+For [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud), use repository `jayant13042004/customer-intelligence`, branch `main`, and entrypoint `streamlit_app.py`. `requirements.txt` supplies the dependencies. No database, paid API, or secret is needed. Select Python 3.12 under Advanced settings. Verify the six pages and run the sample explanation before sharing the URL. Community Cloud resource limits can change; keeping raw data and training outside the app reduces its footprint.
 
 ## Limitations and next experiments
 
